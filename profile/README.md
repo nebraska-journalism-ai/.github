@@ -1,3 +1,5 @@
+<img src="logo.png" alt="Nebraska Journalism AI Workshop logo: a newspaper with network lines" width="96" height="96">
+
 # Nebraska Journalism AI Workshop
 
 Open data, tools and small apps for Nebraska newsrooms. [nebraska-journalism-ai.github.io](https://nebraska-journalism-ai.github.io/)
