@@ -1,6 +1,6 @@
 # Nebraska Journalism AI Workshop
 
-Open data, tools and small apps for Nebraska newsrooms.
+Open data, tools and small apps for Nebraska newsrooms. [nebraska-journalism-ai.github.io](https://nebraska-journalism-ai.github.io/)
 
 The Workshop is a student lab funded by the Seaton Professorship. We collect public records that are hard to get or hard to use, turn them into clean, dated datasets, and build simple apps that let any reporter look up their own county or town. We publish our methods along with the data, so others can check the work and do it themselves.
 
