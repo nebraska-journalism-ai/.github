@@ -11,6 +11,7 @@ No GitHub account or coding needed. Search, filter and download data for your co
 | App | What it answers |
 |-----|-----------------|
 | [County child care](https://nebraska-journalism-ai.github.io/county-child-care/) | How much licensed child care does each county and town have, and how is it changing month to month? |
+| [County assisted living](https://nebraska-journalism-ai.github.io/county-assisted-living/) | How much licensed assisted living does each county have, including memory care and Medicaid waiver facilities? |
 
 ## Data
 
