@@ -13,6 +13,9 @@ No GitHub account or coding needed. Search, filter and download data for your co
 | [County child care](https://nebraska-journalism-ai.github.io/county-child-care/) | How much licensed child care does each county and town have, and how is it changing month to month? |
 | [County assisted living](https://nebraska-journalism-ai.github.io/county-assisted-living/) | How much licensed assisted living does each county have, including memory care and Medicaid waiver facilities? |
 | [County hospitals](https://nebraska-journalism-ai.github.io/county-hospitals/) | What hospitals does each county have, what kind are they, and how many licensed beds do they hold? |
+| [County rural health clinics](https://nebraska-journalism-ai.github.io/county-rural-health-clinics/) | Which counties have a licensed rural health clinic, and which have none? |
+| [County health clinics](https://nebraska-journalism-ai.github.io/county-health-clinics/) | What surgery centers, dialysis centers and public health clinics does each county have? |
+| [County developmental disability centers](https://nebraska-journalism-ai.github.io/county-developmental-disability-centers/) | Where are the licensed centers for people with developmental disabilities, and how many beds do they hold? |
 
 ## Data
 
