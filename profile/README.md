@@ -1,0 +1,61 @@
+# Nebraska Journalism AI Workshop
+
+Open data, tools and small apps for Nebraska newsrooms.
+
+The Workshop is a student lab funded by the Seaton Professorship. We collect public records that are hard to get or hard to use, turn them into clean, dated datasets, and build simple apps that let any reporter look up their own county or town. We publish our methods along with the data, so others can check the work and do it themselves.
+
+## Apps
+
+No GitHub account or coding needed. Search, filter and download data for your community.
+
+| App | What it answers |
+|-----|-----------------|
+| [County child care](https://nebraska-journalism-ai.github.io/county-child-care/) | How much licensed child care does each county and town have, and how is it changing month to month? |
+
+## Data
+
+For people who work with data directly. Each repository collects a public source on a schedule, keeps dated snapshots, and explains its method, its fields and its known problems in its README.
+
+**Elections**
+
+| Dataset | Source | Covers |
+|---------|--------|--------|
+| [nebraska-elections-data-archive](https://github.com/nebraska-journalism-ai/nebraska-elections-data-archive) | Secretary of State canvass books | 2000 to 2024 |
+
+**Health and human services** (updated monthly from Nebraska DHHS rosters)
+
+| Dataset | What it lists |
+|---------|---------------|
+| [dhhs-child-care-roster](https://github.com/nebraska-journalism-ai/dhhs-child-care-roster) | Licensed child care providers and their capacity |
+| [dhhs-hospitals](https://github.com/nebraska-journalism-ai/dhhs-hospitals) | Hospitals, licensed beds and services |
+| [dhhs-rural-health-clinics](https://github.com/nebraska-journalism-ai/dhhs-rural-health-clinics) | Rural health clinics |
+| [dhhs-health-clinics](https://github.com/nebraska-journalism-ai/dhhs-health-clinics) | Health clinics |
+| [dhhs-community-pharmacies](https://github.com/nebraska-journalism-ai/dhhs-community-pharmacies) | Community pharmacies |
+| [dhhs-assisted-living-facilities](https://github.com/nebraska-journalism-ai/dhhs-assisted-living-facilities) | Assisted living facilities |
+| [dhhs-centers-for-developmentally-disabled-roster](https://github.com/nebraska-journalism-ai/dhhs-centers-for-developmentally-disabled-roster) | Centers for the developmentally disabled |
+| [dhhs-ems-roster](https://github.com/nebraska-journalism-ai/dhhs-ems-roster) | Emergency medical services |
+
+**State money**
+
+| Dataset | What it covers |
+|---------|----------------|
+| [nebraska-general-fund-receipts](https://github.com/nebraska-journalism-ai/nebraska-general-fund-receipts) | Monthly General Fund receipts |
+| [nebraska-budget-data](https://github.com/nebraska-journalism-ai/nebraska-budget-data) | State budgets, 1999-2000 to 2025-2026 |
+| [nebraska-tax-incentives](https://github.com/nebraska-journalism-ai/nebraska-tax-incentives) | Tax incentive program reports |
+| [nebraska-state-contracts](https://github.com/nebraska-journalism-ai/nebraska-state-contracts) | State contracts |
+
+## Using our work
+
+- **Free to use.** Everything here is public. Each repository states its license and its original source.
+- **Check before you publish.** Our data is only as good as the records behind it. Read the README's notes on known problems, and confirm key figures with the agency.
+- **Credit.** A line such as "Data collected by the Nebraska Journalism AI Workshop" is appreciated.
+- **Found a problem?** Open an issue in the repository. Corrections are part of the work.
+- **Used it in a story?** We'd like to see it. Open an issue with a link.
+
+## Building something new
+
+New datasets start from [data-template](https://github.com/nebraska-journalism-ai/data-template) and new apps from [app-template](https://github.com/nebraska-journalism-ai/app-template). Both include the folder layout, the scheduled update workflow and the README structure we use across the organization.
+
+---
+
+**Partner:** College of Journalism and Mass Communications, University of Nebraska–Lincoln
