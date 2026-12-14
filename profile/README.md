@@ -12,6 +12,7 @@ No GitHub account or coding needed. Search, filter and download data for your co
 
 | App | What it answers |
 |-----|-----------------|
+| [Election results finder](https://nebraska-journalism-ai.github.io/nebraska-election-results/) | How did each Nebraska county vote in federal, statewide and legislative races from 2002 to 2026? |
 | [County child care](https://nebraska-journalism-ai.github.io/county-child-care/) | How much licensed child care does each county and town have, and how is it changing month to month? |
 | [County assisted living](https://nebraska-journalism-ai.github.io/county-assisted-living/) | How much licensed assisted living does each county have, including memory care and Medicaid waiver facilities? |
 | [County hospitals](https://nebraska-journalism-ai.github.io/county-hospitals/) | What hospitals does each county have, what kind are they, and how many licensed beds do they hold? |
@@ -27,7 +28,7 @@ For people who work with data directly. Each repository collects a public source
 
 | Dataset | Source | Covers |
 |---------|--------|--------|
-| [nebraska-elections-data-archive](https://github.com/nebraska-journalism-ai/nebraska-elections-data-archive) | Secretary of State canvass books | 2000 to 2024 |
+| [nebraska-elections-data-archive](https://github.com/nebraska-journalism-ai/nebraska-elections-data-archive) | Secretary of State canvass books | 2000 to 2026 |
 
 **Health and human services** (updated monthly from Nebraska DHHS rosters)
 
