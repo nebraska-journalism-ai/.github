@@ -14,7 +14,7 @@ No GitHub account or coding needed. Search, filter and download data for your co
 |-----|-----------------|
 | [Election results finder](https://nebraska-journalism-ai.github.io/nebraska-election-results/) | How did each Nebraska county vote in federal, statewide and legislative races from 2002 to 2026? |
 | [General Fund receipts](https://nebraska-journalism-ai.github.io/nebraska-general-fund/) | Is Nebraska collecting the taxes it expected? Monthly receipts charted against the forecast since 2016. |
-| [Local budgets](https://nebraska-journalism-ai.github.io/nebraska-local-budgets/) | How does your city, village or county spend its money? Property taxes, spending and debt for 2025-26, with history since 2000. |
+| [Local budgets](https://nebraska-journalism-ai.github.io/nebraska-local-budgets/) | What does your city, village, county or school district do with your taxes? Property taxes, spending and debt for 2025-26, history since 2000, and state aid and enrollment for schools. |
 | [County child care](https://nebraska-journalism-ai.github.io/county-child-care/) | How much licensed child care does each county and town have, and how is it changing month to month? |
 | [County assisted living](https://nebraska-journalism-ai.github.io/county-assisted-living/) | How much licensed assisted living does each county have, including memory care and Medicaid waiver facilities? |
 | [County hospitals](https://nebraska-journalism-ai.github.io/county-hospitals/) | What hospitals does each county have, what kind are they, and how many licensed beds do they hold? |
@@ -50,7 +50,7 @@ For people who work with data directly. Each repository collects a public source
 | Dataset | What it covers |
 |---------|----------------|
 | [nebraska-general-fund-receipts](https://github.com/nebraska-journalism-ai/nebraska-general-fund-receipts) | Monthly General Fund receipts |
-| [nebraska-budget-data](https://github.com/nebraska-journalism-ai/nebraska-budget-data) | Budgets of counties, cities, schools and other local governments, 1999-2000 to 2025-2026 |
+| [nebraska-budget-data](https://github.com/nebraska-journalism-ai/nebraska-budget-data) | Budgets of counties, cities, schools and other local governments, 1999-2000 to 2025-2026, with school income and enrollment |
 | [nebraska-tax-incentives](https://github.com/nebraska-journalism-ai/nebraska-tax-incentives) | Tax incentive program reports |
 | [nebraska-state-contracts](https://github.com/nebraska-journalism-ai/nebraska-state-contracts) | State contracts |
 
